@@ -33,3 +33,7 @@ build/
 
 ### Misc ###
 /run/
+
+# Hytale DevKit generated files
+/libs/
+/downloader/

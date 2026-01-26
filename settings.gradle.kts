@@ -2,14 +2,10 @@ pluginManagement {
     repositories {
         gradlePluginPortal()
         mavenCentral()
-        maven("https://maven.hytale-modding.info/releases") {
-            name = "HytaleModdingReleases"
+        maven("https://raw.githubusercontent.com/ixDarkLorD/ModResources/main/maven/") {
+            name = "Dark Mod Resources"
         }
     }
-}
-
-plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
 val properties = java.util.Properties()
