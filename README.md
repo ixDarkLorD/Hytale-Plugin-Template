@@ -36,7 +36,7 @@ plugin_name=ExamplePlugin
 plugin_description=An example Hytale server plugin.
 plugin_author=YourName
 plugin_website=https://example.com
-plugin_main_entrypoint=com.example.myplugin.MyPlugin
+plugin_main_entrypoint=com.example.myplugin.ExamplePlugin
 plugin_version=1.0.0
 server_version=*
 ```
@@ -49,7 +49,6 @@ server_version=*
 1. Open your recommended IDE (IntelliJ IDEA) or supported alternative (VSCode) and select Open Project.
 2. Navigate to the template folder and confirm.
 3. Wait for Gradle to finish.
-   - ✅ This creates the ./run folder and generates a HytaleServer run configuration automatically.
 
 ### 3️⃣ Authenticating your Test Server
 

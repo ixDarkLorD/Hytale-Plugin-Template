@@ -2,9 +2,6 @@ pluginManagement {
     repositories {
         gradlePluginPortal()
         mavenCentral()
-        maven("https://raw.githubusercontent.com/ixDarkLorD/ModResources/main/maven/") {
-            name = "Dark Mod Resources"
-        }
     }
 }
 
