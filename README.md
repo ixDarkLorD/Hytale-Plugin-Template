@@ -1,15 +1,14 @@
 # 🛠️ Hytale Plugin Template
 
-A ready-to-use **Java plugin template** for Hytale. This project simplifies plugin development by handling:
+A simple, ready-to-use **Java plugin template** for Hytale that takes care of the setup so you can focus on making cool stuff.
 
-- Classpath setup
-- Server execution
-- Asset bundling
+What it handles for you:
+- Classpath configuration  
+- Running the server  
+- Bundling assets  
 
 > ⚠️ **Early Access Notice**  
-> Hytale is in Early Access. APIs, features, and this template may change frequently. Always use the latest version for the best experience.
-
----
+> Hytale is in Early Access, so things can change fast. Make sure you’re always using the latest version of this template.
 
 ## 📋 Prerequisites
 
