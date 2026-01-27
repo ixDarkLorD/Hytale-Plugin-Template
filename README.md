@@ -10,6 +10,8 @@ What it handles for you:
 > ⚠️ **Early Access Notice**  
 > Hytale is in Early Access, so things can change fast. Make sure you’re always using the latest version of this template.
 
+---
+
 ## 📋 Prerequisites
 
 Before you start, make sure you have:
